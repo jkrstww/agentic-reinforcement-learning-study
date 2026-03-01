@@ -1,0 +1,37 @@
+{
+  "hash": "c6b87a3e",
+  "configHash": "a8e16453",
+  "lockfileHash": "1dd5ae77",
+  "browserHash": "91de6afa",
+  "optimized": {
+    "@vue/devtools-api": {
+      "src": "../../../../node_modules/@vue/devtools-api/dist/index.js",
+      "file": "@vue_devtools-api.js",
+      "fileHash": "f8f00ae0",
+      "needsInterop": false
+    },
+    "@vuepress/shared": {
+      "src": "../../../../node_modules/@vuepress/shared/dist/index.js",
+      "file": "@vuepress_shared.js",
+      "fileHash": "aa43f71d",
+      "needsInterop": false
+    },
+    "vue": {
+      "src": "../../../../node_modules/vue/dist/vue.runtime.esm-bundler.js",
+      "file": "vue.js",
+      "fileHash": "65807654",
+      "needsInterop": false
+    },
+    "vue-router": {
+      "src": "../../../../node_modules/vue-router/dist/vue-router.mjs",
+      "file": "vue-router.js",
+      "fileHash": "a8941233",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-QVH7HXGF": {
+      "file": "chunk-QVH7HXGF.js"
+    }
+  }
+}
